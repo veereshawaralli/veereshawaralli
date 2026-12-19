@@ -1,26 +1,30 @@
+<!-- Veeresh · GitHub profile at github.com/veereshawaralli -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;height=254&amp;color=0:089AB5,32:133861,65:302276,100:8845E8&amp;text=V%E2%80%89E%E2%80%89E%E2%80%89R%E2%80%89E%E2%80%89S%E2%80%89H&amp;fontColor=FFFFFF&amp;fontSize=84&amp;fontAlignY=33&amp;desc=BACKEND%20%20%2F%2F%20%20MACHINE%20LEARNING&amp;descAlignY=58&amp;descSize=25&amp;animation=fadeIn" />
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=checkered&amp;height=218&amp;color=0:05748E,30:102448,60:16113B,100:6238B8&amp;text=V%E2%80%89E%E2%80%89E%E2%80%89R%E2%80%89E%E2%80%89S%E2%80%89H&amp;fontColor=FFFFFF&amp;fontSize=84&amp;fontAlignY=40&amp;desc=BACKEND%20%20%2F%2F%20%20MACHINE%20LEARNING&amp;descAlignY=73&amp;descSize=25&amp;animation=fadeIn" alt="Veeresh — Backend engineering and machine learning" />
-  </picture>
+  <img src="https://kroki.io/vega/svg/eNqlVm1vmzAQ_ivIVdU1IanfeMunqVKlTVqlapVWaVM_OGASFIIzIO2yKP99ZwIpENiaDAkEd4_te-65s9mi1yjI52hCsItNNJfRbJ6jCbNtE4l1rrLot0QTlKhEIhOtRBBEyQxNADoV_mKWqnUSgP8CO_iW2ABZinSRocmPLco3Kz00lX4Odpn4KoDvLbzlMtUvv_TjRcRrMHPKdyba1Cwj4rhgKsM7mB0b797ibJnDKI5rxi2apSKIYEEdB7yJGCLJcrXaR6jCMJPgw2Pg46tYpZoKs7gQPtqZdYBVAxBMuUUbANKYoUzG7nkHMamV8KO8zgyP3R1c5iFF2WY5VfFfkpRFswRin6APgcjXy3E0IJyNnetLrRqqEndArdRrBRxSk2ogCKpxezlrUDIsgZcuOk4guhCuFGGImjwOo8fkbbwzGGMHaV4oTNVS48AlNL3FBtXprgQo2km28NQXuLofEU4NLPTT4QY2CNzU5W3TqLBdFRzzVC1kXxnEUSJF-o4ysOzQK5j3lYEjhNsCNMvAF8LRgKIM9lE9taqZjK2eEnFscDTFd4kzZN7AV9mhDB4-33B6fVwBxGVDxgdZlHRARTKLm1VQYZiNb1w-5GRI3PZgwq871U1hQ8hO1Lcqr_sRLdTVT9srpeSFug3TqLB1iosupqwq0Z4c92T4kODSAultbUGQxXq6qo2J0hPbtxxoeay1AHV4Z9NNw4pR2a-ly3bPW5lgTlpLe_S_Vj5BY8sDIeeExYQZlBvEHjGsP0fUMyz6Hf1j3353wzreUcM2-1Ewzy37scEll796TqjCU-Py8UXKVGZz8SpSEcdREbtK8sdmsqjdlVvXlU4oqiF111IlKoMKlZXzqX28WRi3qpUw2lbUPpfWt7u7r3ePn3rYEIK76ISsTPcRnUwk2SiTaRT28rGP-Fjt859S61w-D5t8rhLDMG7gvoX_FJkE5df9lx6WjHWR9GnApTxPM37E0W5LRj2sOT6b5WYKtZ2IpSzPTBPlKaQyVOmy_kOVyZ9rSIIsWkKkefE3ppsDpHLggBLQJCjSZW4epttv0qdP6PL6fM-7P99sLJM=" width="100%" alt="Veeresh (@veereshawaralli) — Python, backend engineering and machine learning" />
 </p><p align="center">
-  <strong>I build Python tools that help developers find and fix bugs.</strong><br />
-  I’m a final-year student in India and a competitive programmer.
+  <strong>I build Python tools for developers and compete in programming contests.</strong><br />
+  I’m a final-year student in India looking for backend and full-stack internships.
 </p><p align="center">
-  <a href="https://www.linkedin.com/in/Veereshawaralli/"><img width="78" src="https://img.shields.io/badge/LinkedIn-105579?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:veereshawaralli.work@gmail.com"><img width="73" src="https://img.shields.io/badge/Email-243468?style=for-the-badge&amp;logo=gmail&amp;logoColor=B3DEFF" alt="Email Veeresh" /></a>
-  <a href="https://www.instagram.com/veereshawaralli/"><img width="106" src="https://img.shields.io/badge/Instagram-492883?style=for-the-badge&amp;logo=instagram&amp;logoColor=E3D6FF" alt="Instagram" /></a>
-</p>Selected projects
-IRONCLAD · AI code repair
-When a Python build fails, IRONCLAD proposes a patch and tests both versions in separate Docker containers. It opens a draft pull request only after a developer reviews the changes.
-<p align="center">
-  <img width="600" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=22&amp;duration=1950&amp;pause=1550&amp;color=58E4EB&amp;background=101729&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=52&amp;lines=%3E+Trace+the+failing+test;%3E+Propose+a+minimal+fix;%3E+Rerun+tests+in+Docker;%3E+Review+the+diff" alt="IRONCLAD workflow — trace the failure, propose a patch, compare tests, review the diff" />
-</p>QueryMesh · Distributed search
-How do you turn results from several machines into one ranked list? That’s the question behind QueryMesh, a distributed search engine I’m designing in Python. Preview the landing page →
-My toolkit
-<p align="center">
-  <img width="480" src="https://skillicons.dev/icons?i=python,django,flask,mysql,sklearn,tensorflow,docker,git,githubactions&amp;theme=dark" alt="Python, Django, Flask, MySQL, scikit-learn, TensorFlow, Docker, Git and GitHub Actions" />
-</p>Experience · AI & ML intern at Elevate Labs and college ambassador for Techfest, IIT Bombay.
-
-I’m open to backend and full-stack internships in India. Let’s talk →
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=95&amp;color=0:089AB5,32:133861,65:302276,100:8845E8" alt="" />
+  <a href="https://www.linkedin.com/in/Veereshawaralli/"><img src="https://img.shields.io/badge/LinkedIn-105579?style=for-the-badge" width="78" alt="LinkedIn" /></a>
+  <a href="mailto:veereshawaralli.work@gmail.com"><img src="https://img.shields.io/badge/Email-243468?style=for-the-badge&amp;logo=gmail&amp;logoColor=B3DEFF" width="73" alt="Email Veeresh" /></a>
+  <a href="https://www.instagram.com/veereshawaralli/"><img src="https://img.shields.io/badge/Instagram-492883?style=for-the-badge&amp;logo=instagram&amp;logoColor=E3D6FF" width="106" alt="Instagram" /></a>
+</p><p>
+  <a href="https://github.com/veereshawaralli/IRONCLAD"><img src="https://kroki.io/vega/svg/eNqdVU1zmzAQ_SuMMplpE6AS4tO3NL2kk7aT9pB-TA4ySDZjQFTgJK7H_70rDBg7Jm3CgZF2n8S-fbvLGj2kST1HE4JDbKI5T2fzGnaebyK2rGWV_uFoggpZcGSikiVJWszQBKBTFi9mSi6LBPwnOMDviQ-QnKlFhSa_1qhelfqo4nENdl7EMoH9GlY1V3rxqF_3LFuC2aXOxkSrgcWiJAJTG15vDgne7OI8MIs0ywbGNZoplqTwQR0HrFgGkVS1LLcRSiEqDj5sA59YZlJpKgR7jk_QxhwCvAGg5ToEkL0bOsDdRj9mn4pqlU9l9kwyqnRWQIwT9CZh9TK30zPiUjt4e6rVQV2CelQpHzrguWM6DdDTgaGtbAMoOW-BpyF6mih0wkLOhNAuWbI4rfc_ZJPd-eDMxgHSvJBQMtc4cDFNb7FCQ7olA-WOkm08g89_sgjxDCsIr7FhEQdft1vjhhDf8H0DG4Q6xo3Vbjv4z4ZrreSCj8mepQVn6j9kp-5UJOwZ2cNACEGekZ36cTJNGtm7qG4PqpfY_miKwy7F76iree1XROD0EpxRO3paDFAiVl81ttdkJmYZ_76PsmnUw2zskh7341-4Y4rXSi9eKXqIsRHgjFAQ13ACi-KjcqKTwBVTHqHRrB7ktMt1j79k5fC-7dDqvR9lWhxx73VuzR9HhljjGZy--vrl8-X1xYemy2RRf2s7sfV70bHuE1RE2-7TR4auihWVVXGV9t7bw9HnY9xVSzdMo4NZGjivpXNxZWiMoXjJUjVCyjlKaqfaIalcFrICvfgoJ_cJJ48ccIIxsU_qBZVHMJRe5GbUs6iXQ-EZeE7x_asL0B0pQHjuzLZZYPAULOftnDQRtE5RCany4c-y4r-XQIA384qpuvnT6skFMjvwR4YBhlI9YczdbdsefPmFjj-88G7zFwkvg8k=" width="100%" alt="IRONCLAD — AI code repair · View source on GitHub" /></a>
+</p>IRONCLAD proposes fixes for failing Python builds. I use separate Docker containers to compare test results before and after each patch, so reviewers can spot new failures.
+<details>
+<summary><strong>How a fix reaches a pull request</strong></summary><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=22&amp;duration=1950&amp;pause=1550&amp;color=58E4EB&amp;background=101729&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=52&amp;lines=%3E+Trace+the+failing+test;%3E+Propose+a+minimal+fix;%3E+Rerun+tests+in+Docker;%3E+Review+the+diff" width="560" alt="Trace the failing test, propose a minimal fix, rerun tests in Docker and review the diff." />
+</p>1. The diagnostic agent links the failure to specific Python functions or classes.
+2. The repair agent can edit only the files cited in the diagnosis.
+3. The verifier compares test failures and runs lint, type and security checks.
+4. A developer reviews the changes before IRONCLAD opens a draft pull request.
+</details><p>
+  <a href="https://github.com/veereshawaralli/QueryMesh"><img src="https://kroki.io/vega/svg/eNqdVV1vmzAU_SuRq0pbC8jGJkAep732YdpDH6Y8OGASK4AzY9pmUf77rgmhhiTVukhB5t7j63N8PzigV5mbDVoQnGAPbYRcbwy8RXMP8daoRv4RaIFqVQvkoR3Pc1mv0QKgK55t11q1dQ7-Oxzjb2QOkIrrbYMWvw7I7Hd2qxaZAbuoM5XD-wFWRmi7eLOPF162YGY0PHpo71h8SlIw9fQGc0Lw8Z3nxFzIsnSMB7TWPJdwoOUBK14Ck8ao3YmhKopGgA8HoCdTpdJWCuVhHK_Q0XMBkQPotboAMopwBiyP9ucNV9Hsq5UqP7iMRq5r4LhAX3Ju2iqQD4TRIP56b7ODzhc0oHbq9Qx8DL2wA0aWGDqlzYGSxx54n6DLi0J3PBG8KKxL7XgmzfiggLzvjx8CHCOrCxVaVRYHLm7lbffIlbvjkLmrYjuPc_yTT2I8w9w-WTLDMwJ_yi5MfmfrBBqttuJWrktZC67_IdfJKmad7Fu5FizjE8A41_FcYAtYHgdWz5OSJQGNxhfbO3AQU3C4fRCn0z6IEzDwel2OE-oz_DgUSZBEVzNSiWaDPlWBH9O4KJss5KtT2ZwrrndRFo1r34i3G2Og8zhBf7RC75865nCiqs3PcegovcakoEV6YmK3uK6G143fCC0H7_N0eswxnuSBpVP94f_q-S6hLOSqNSKfNVCW2S1hYfrxFU-FVapWDRSVuKmLXeiKyEQXCfFY2Ce6lmCMZykraeTTqPIp9OaG4hd6vUNH1XK1UdjVLiGW39LraxpaueaV6MeNh4yG9BZKV-43pxG_WxAgugnAtek-WHYWQKpD6CYYCUjanvWGaF2rfD4cY2645fEvjy9NBw==" width="100%" alt="QueryMesh — Distributed search · View source on GitHub" /></a>
+</p>QueryMesh is a distributed search engine I’m designing in Python. I’m exploring how to combine results from multiple servers into one ranked list. Preview the landing page →
+<h3 align="center">Tools I use</h3><p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,flask,mysql,sklearn,tensorflow,docker,git,githubactions&amp;theme=dark" width="490" alt="Python, Django, Flask, MySQL, scikit-learn, TensorFlow, Docker, Git and GitHub Actions" />
+</p><p align="center">
+  AI &amp; ML intern at <strong>Elevate Labs</strong> · College ambassador for <strong>Techfest, IIT Bombay</strong>
+</p><p align="center">
+  <a href="mailto:veereshawaralli.work@gmail.com"><img src="https://kroki.io/vega/svg/eNqVVM2O2jAQfhXkarU_ZCM7xEmWU9Ve21MPe6g4mMQJFolNbbMsRUh9jb5en6RjE7KGsu2WA3JmPo_nm_lmdmgjKrtAU4ILHKEFF83CwhdNIsTWVhnxnaMpkkpyFKEVqyohGzQF6JyVy0artazA_w7n-APJANIxvTRo-nWH7HblrmpeWrBzWaoKvndwsly7w7P7e2LtGsw53kdoGxjuHwqw9MkN1ofM4Y5ZDua0cOBatG1g3KFGs0rAcy4LOLEW8jBWrQ75qbo2HHw4BjalapV2REiSzGmG9tELgJwAeqb72d79ooGn2XZz1f6FqRGNhBSm6KZidt3F4o6kkzi_vXKlR0f6A2qlNkfgOIkSD6SJwx16EkDJuAdeFejPOqB3rOCsrp1LrVgp7OlDMXm5n9_FOEeOF6q16hwOXMzRW25RSHfFoDEXyXpP-MD1Zzy6Ht9QfHzmbnI7vh59JBNvvy_SwUGdg2SpsyeT4YKzpsSjSVEM6MSHKVI8ShI8KjLqw-XJCyBOfUAosM-ABhn4Slqtlvw1zbRCcqbfoJmsrLivbwigASBlOTkDnIpqTh-wA8z2Q1aPZ9In8eS0gb0dx8WlfmlRNdyctMzy51cm0XsCxXzi9tePn2ZUKind-LrwStovvfCOU0cvia3O6vIgNncldBkmzb3hWgzex_NBzrGb73Ax0PR8M2SuDqwFdYXBywOZ05l8O-MnzjU3C7ZhmrWtiDdKL983HRNtXEJdLxcguViAOa4o55cK0CmpDDSQv8qfvoE_wfk_CjCLehWAYiXreD--EbIaWlAr3YUL2vBva6gQ90Jn2vrt7iQP6xZEzED5SDhpRkO0Xlz_H3CShAFn-98RsgoN" width="100%" alt="Let’s connect — veereshawaralli.work@gmail.com" /></a>
+</p>
