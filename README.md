@@ -1,38 +1,74 @@
 <!-- Veeresh · github.com/veereshawaralli -->
 <p align="center">
-  <img src="https://kroki.io/vega/svg/eNrdWFtv4kYU_ivWrFZJgLhz95inpmlUtoW0aqusqioPgz0mVozNGpOERvz3zhhMDBgDCcnDRiKemXPm8n3n4jN-Bo-hn92BNoICtsCdCgd3GWhTqjtykiXj8D8F2iBOYgVaYCR9P4wHoK2lfendD9JkEvta_glSyBHUKkOZ3o9B-99nkE1HZmqqvEyPq9hLfN1_1q1MpabxZP49yGiih885nLXAtDyCMdNDi-MthxGGRrM46Ms4yseDMIpKo89gkEo_1Fuak-iWjPRZxlkymp8xCYKx0jJoa0ReEiWpAeO7jgj6YNYqKxBCSioEYey4ayqcOyUV6MEAyxUVtLLNgrPZ7cz8tZaMjafDfhLVcDYOB7EG0ganvswmQztsIEps5-yzMSIoeFxqjZLHQrGJW9goavsavbl1S6qouVD8LMAmm-CTFEoGgRElI-mF2epGNnqZ7zRs6ACDCwRpMjR6WiQNvPsp2Bfu-E6OVPkEXph6kTIHKHsPo-vegzmtwmeoIAwXp2yQFj7LicjS5F5tc5wojJVM93AcKoIgp6eswMqe5QdyTWHVJ5TPhVG4nS1P9XUtAug29rnTUE-j0_MCnI3JWaUF7mSUgIM8bk-elzFKMEQ7onFvUpHAjMoaUqEDXeTWBZqCDuaaVO01KE9eTzh_TOe9qe6htSDcL22t00GQW5WzdFhW5ix8PJIcBAmuI4lDgdg-2egAkkZS46wkKZeUvfOkd9I81f7TLFLROXLOGoicNU8szVq3UoqZEVPKTo4YpMzl_doY9CUnqj4GkU3YahgWDmFzVhVygzT0wRv8a8mj5qqJGyaPIZuh1oKuPIntdLtSmrdRYzG1Ms-7wiEbeX4JkeEqiGnyCF7tHOfM0h6AGV-mZmYLY_xLxIgRoZd3S8MxAkSEcRyLEpg_O5xB69KlOO-52KmeBUXlTkf0L8JU_UuAMcoDWuOAgeIkIDscEG0zjqgyjmY-lWEMjpHi4CEpjh8rw3FOtEtCWEOs4l59ZL-ssSPLVVNL2XHeEeIQAu2jMYhcT9Y6ZhBslC9rjhlw3ws2K9ZMPW0hIpeUMsuPD0qlSpd1jzKVUTTPPkmc_bVaQWBalZW4F_B5VjJTyqJhEidjbTFVCL-u88jy60F9McPMrjLSWWml5JyDOfTNV0zvQQt2KbQc0RW6WZloNLM48OfQtsR79esGrWFCjK1hQtRdLvprEq4g66sHFb0JWEdA_SBuh9OegdgR7wwQO_D7BkjEh1pQsBvY4bzrCAvhGyy6nFsUdrDoUaobXYEtQd4X8Twyv2OTcvSBJtWGhB1Euii3p9NFJIfKjIUZutGm1hbWoN8Zs0M-1Kjnzo1gPVE0cvO-t1kFfatZ96sfcF4vrFy6GaqoIDilVQUEPVr9AJm-QvY3KjDMNnTq7qFVCs4ODbTlHK-vQ_745-_O79eWZf2gfz9dXP52df3zote7uOx8ub6yulcXf15_uf7loBLFd5X_niUKFnhHjaIr23nNr-0Yy6FafHFrgSyV8ThI0mH56-xYfZtoulRufplmeRFsHMFsZb4Ba4cAoWG6tVwu_3z0ivVI9XL51fjw5QirXs5cQw9fDaHq1Yp70yvOh8sr3s7-B0joRd0=" width="100%" alt="Veeresh · @veereshawaralli · Python, backend engineering and machine learning" />
-</p><p align="center">
+  <img src="assets/eclipse.svg" width="100%" alt="Veeresh · @veereshawaralli · Python, backend engineering and machine learning" />
+</p>
+
+<p align="center">
   <strong>I’m Veeresh, a final-year student and competitive programmer in India.</strong><br />
   I like finding the pattern that turns a hard problem into a short Python function.
-</p><p align="center">
-  <img src="https://kroki.io/vega/svg/eNrVV99v2jAQ_lciVxWlhMh2Eifhber2UE3dr06rtIkHk9hgATFLzFqG-N9nB0KTNKBRiYfyECV3X3z3fT5fjjV4FImagAGCIbTBhInxROmnKLQBXSqZi78MDEAqUwZssKBJItIxGGjoiMbTcSaXaaL9F9CDBEENmdNsmoPBrzVQq4V5NWOx0naWxjLRz2t9p1hmbp7M5Q-dLbW5H8KNDVZVC_J8bdqltzf7BbDM89kMjZmL2axiXINxRhOhA5o89B2d6UxyJRfbDCXnOdM-6Gg-sZzJzFBxMQ4DH2zsKsCvABBEsQdrAFRbYSfGZrgxP3svRb6aj-TsiBi5GKc6xwG4Sqhazh1xjTzXCbqXZndAKdAetZCPJbCHbVwAo9DgtttWgaLeDnhZ-BtCgQsaMsq5cckFjYWqB3LQ8_vBtQMDYHgBnsm5wWkXNfSmK1Clu6B651rJFp5qgM4dtPou_tHpXfU92Mfwmo7yq1ykz0Jgx-92uwU5lckpq6VPEka26W-dD42qwXViOyt0Alc7qnWIkd-owyjSBpqOZ3VBy7xch7SKkdFVDk7a_OMZlDu6R7mItGlRq_mZSBnN_qPmScy3-h0q6VEQFvUx3BzUGDnRAZV9fOI5OEkK5LvBG5ECnVMHz_XfTEVE5xTCJcXH4E0IEfh1JU7qmR60ouirFsUyfZOEvUpT6vY6lhsZgFUiMCH9BqJY4WcHnFWu-teTxMTn9IienEeEx0f11AVEjvWaF92YrdgZm7GrP_htH9VyDjhjrWMStkUud-F1kXHQiBwGbaesLTDHPHkRWLGnAyNg4am8_87CsH__4ebzp_fW3a2-fP92e_OxmFhkqu4b3P1j1LevVF1zmcpclwwrnQ_tU2RVC89vzqUhei25LyKeWmqSMWYlYixU7hwgRlqJcZdH7cRymub9nGWCH2RGXjLzmruMPM9QG9q7U6PPeErnbDfZ2UBlOg6X2bw63ufs91JzZ0VroJkq_huYJgEGgacHJ90rgDCH2d6vVoxGpy-HIGxfzxzu05fDbnW14eYfbGYgOA==" width="100%" alt="A 20-second mind trick · Pick three digits" />
-</p>1. Choose three different digits from 1 to 9. Write them from largest to smallest.
+</p>
+
+<p align="center">
+  <img src="assets/eye.svg" width="100%" alt="A 20-second mind trick · Pick three digits" />
+</p>
+
+1. Choose **three different digits** from 1 to 9. Write them from largest to smallest.
 2. Reverse that number. Subtract the smaller number from the larger one.
 3. Add the result to its reverse.
+
 <details>
-<summary><strong>Reveal my prediction</strong></summary><p align="center">
-  <img src="https://kroki.io/vega/svg/eNrtV8Fu4jAQ_RU0VUW3pMh2EsfwDz10d6UeVj24iUMjQswmZguL-Pcdm4QmFLpUKuqlHIg982KP37wZzBqes8Q8wZgSQTx4UtnkyeAs4h7IhdFV9lfBGApdKPBgLpMkKyYwRuijjKeTUi-KBP0XJCCcEoTMZDmtYPxrDWY1t6-WKjZoV0WsE5yvcWRUaQdL-_VH5gs0B2TjwapluGE0RFMd3c5MCbHIJs6dnVOG5jTL85ZxDZNSJhluaOPAkcwxksro-TZCnaaVQh8Z4nlinevSHsWPGeMMNl4bELYANKTE5x0A7axQk7F52NiPt6OiWs0edf4GGVU2KTDGMVwl0ixmw-yaBv4w-nZpswMNQzvUXD83wAHzmANGNjDYpq0FpYMaeCngNVFwIYWSaWpdei7jzHQ3GtKX96PrIYnAngvSUs8sDl3SHm-6gvZx5xJTd_CwztPeoH9Lev3BFQubba6Db4N-744SZu005DcdByOkJ0TvZ8Dc85Zz-7yLROTgvLuMEFu0ZREHfceQKfVUHRNLnhVKlieIhccpd7wdE8tIRCSlb4glTUc8jZ1Ymqju90U_ZGE3M7UDt_IPZsLxWnWycVod-n64V4gsOFCGo-BQEVIm_lOEJ_NKBVOBeqvGUtTGI9LmwZK6hrRk7rHazlY4o5aaWJeFKr9jCIuqHSs9JAK4iELhxwEczQXrlrRRyyOsOk9rZerqThfmR12bDZX-oXrc6cq90nbNdKErVIJqnPf7aQhdi-xkVbC9rFJmMTJHobQXj7fhd894Ygd_1cK_lPMxyiGfqJxARGdXThh89ZzzKEe8SznNL9HHKCccnb_n8PCr55xHOaNPVA4fvb_nILHbuw_mqJAzVV9HPTClLKpUl7P2f5JK_V4gCcqlVpbG5cAmGcb2X5BE6iGzVzLvZbX6SvX-Ff3Oig-bf6SfNe8=" width="100%" alt="My prediction is 1089" />
-</p>Try another set of digits. You'll get the same answer.
+<summary><strong>Reveal my prediction</strong></summary>
+
+<p align="center">
+  <img src="assets/secret.svg" width="100%" alt="My prediction is 1089" />
+</p>
+
+**Try another set of digits.** You'll get the same answer.
+
 <details>
 <summary>How did I know?</summary>
+
 The middle digit cancels when you subtract. The difference is always 99 times the gap between the largest and smallest digits. Its middle digit is 9, and its outer digits add up to 9. Reversing it and adding gives the same total every time.
 
-For example, 742 − 247 = 495, then 495 + 594 = 1089.
+For example, `742 − 247 = 495`, then `495 + 594 = 1089`.
+
 </details>
-</details><h3 align="center">Which sort finishes first?</h3><p align="center">Each sort starts with the same 16 numbers. The bars show step 31. The totals show how many comparisons each sort needed to finish.</p><p align="center">
-  <img src="https://kroki.io/vega/svg/eNrNlstu2zAQRX-lYHaFE_AlUvSyuwLdNC3QRZEFrYcjxBYNSW6TGv73Ug8rmjHdOoEDJAYCe45EXc69Y3NHfhdpc0_mjMZ0Ru6zYnnfkLlg_oPdNq4u_mRkTkpXZmRGNjZNi3JJ5p4ubPKwrNy2TD2_opIqRv0la1s91GT-c0eap017a5Ulja9nZeJS_3nn3zVZ1b55bP_9squtL19zSvcz8jQtMdOWBn1jmUndlg9Kx7ruFsiL1WpS3JFlZdPCP7JV4t_ZlddSN27Ta3R5Xmee0Ru_o8StXNVuhmmmhCT72fSCaHIBtTThFFzAwApDO_Z3-_ZvNjajyR5PNKMjz8LJp-1iscpIuyVXNt86G0Yq5PFWyZVKcpXnh1umqLZlfV1nVTHSH-H2TS1hMXYkinzBroplOV086fcAN3qe60KjJ3AZspzHKuQ4_3cT3MYmRTNdnd6oV6mMDJIpo1Awgxo5DakUygdEk9eGg9HoQ-LWG1sVtSvrEynhwZTkPE_DKVm70tW-adnJkERnhKQ367yUnL_jz6WPb1O48kUTYTOzuOBERPLtJ8JcfiSeu3CxkdDsvY2Efi8TcRySt5mIr9sieXjRNOS5UXlysWkw9M2nQUeXn4bnLpwxDefbIcU7yd-xLS_J3398qf0a_gg1J6lttuubR3J41Ai8Qdc9LD-am5iEvhUEMAutOd526BPinXWJq8qsuvUHum393W2-ZPm0KeL4ilvUN9HumuSVW7dFv7L1D1jYyju3v5sNBX9ALO06O5BZf3N_cvTtEPGM-I62B0Nw8uhgpDqoglDLDjIRpIZ3NAxZezL31IQp7zUxHsayV3WCqkFWmMa9rDhI_fG9ozJM2SCLhrHoZbETd0eDrrAwrnthOkxNL4yFbRJ0UBY2SpgYNGz8Ke2oZAo4haiQIB-IRhwEBFENXUY0Ri5DHFEFfESUo_AhLDn0AmFFYb8Q1jEICaJGgZBAqpiEIUFYcGgkwhGFIUFYxSAkkOooBh0bfyN6quHUIGokCAGkMeNgy4gKCiKCqIxBRBBVCuwI0VgCIyA1lMMMIMyRyQgLFD-EIzTNCGtkM8IG2Qwxowz5jPnwDWgQvvOvv5RmDxg=" width="100%" alt="For this input, bubble sort took 105 comparisons, insertion sort 75 and quicksort 43." />
-</p><details>
-<summary><strong>See the input and the rules</strong></summary>nums = [14, 13, 5, 6, 16, 3, 9, 12,
+</details>
+
+<h3 align="center">Which sort finishes first?</h3>
+
+<p align="center">Same 16 numbers, one comparison per tick. The white bars show the two values just compared.</p>
+
+<p align="center">
+  <img src="assets/sorts.svg" width="100%" alt="For this input, bubble sort took 105 comparisons, insertion sort 75 and quicksort 43." />
+</p>
+
+<details>
+<summary><strong>See the input and the rules</strong></summary>
+
+```python
+nums = [14, 13, 5, 6, 16, 3, 9, 12,
         2, 1, 8, 4, 10, 15, 11, 7]
+```
+
 I counted comparisons between values. Bubble sort stops after a pass with no swaps. Insertion sort swaps adjacent values until the next value is in place. Quicksort uses the last value as its pivot.
 
-Quicksort won this round with 43 comparisons. Insertion sort took 75 and bubble sort took 105. Change the input order and the winner can change too.
-</details><h3 align="center">Beyond the puzzles</h3><p align="center">
+**Quicksort won this round** with 43 comparisons. Insertion sort took 75 and bubble sort took 105. Change the input order and the winner can change too.
+
+</details>
+
+<h3 align="center">Beyond the puzzles</h3>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,django,flask,mysql,sklearn,tensorflow,docker,git,githubactions&amp;theme=dark" width="475" alt="Python, Django, Flask, MySQL, scikit-learn, TensorFlow, Docker, Git and GitHub Actions" />
-</p><p align="center">
+</p>
+
+<p align="center">
   AI &amp; ML intern at <strong>Elevate Labs</strong> · College ambassador for <strong>Techfest, IIT Bombay</strong><br />
   I’m open to <strong>backend and full-stack internships</strong> in India.
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/Veereshawaralli/"><img src="https://img.shields.io/badge/LinkedIn-105579?style=for-the-badge" width="78" alt="LinkedIn" /></a>
   <a href="mailto:veereshawaralli.work@gmail.com"><img src="https://img.shields.io/badge/Email-243468?style=for-the-badge&amp;logo=gmail&amp;logoColor=B3DEFF" width="73" alt="Email Veeresh" /></a>
   <a href="https://www.instagram.com/veereshawaralli/"><img src="https://img.shields.io/badge/Instagram-492883?style=for-the-badge&amp;logo=instagram&amp;logoColor=E3D6FF" width="106" alt="Instagram" /></a>
