@@ -70,6 +70,6 @@ I counted comparisons between values. Bubble sort stops after a pass with no swa
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Veereshawaralli/"><img src="https://img.shields.io/badge/LinkedIn-105579?style=for-the-badge" width="78" alt="LinkedIn" /></a>
-  <a href="mailto:veereshawaralli.work@gmail.com"><img src="https://img.shields.io/badge/Email-243468?style=for-the-badge&amp;logo=gmail&amp;logoColor=B3DEFF" width="73" alt="Email Veeresh" /></a>
+  <a href="mailto:medicoveeresh8818@gmail.com"><img src="https://img.shields.io/badge/Email-243468?style=for-the-badge&amp;logo=gmail&amp;logoColor=B3DEFF" width="73" alt="Email Veeresh" /></a>
   <a href="https://www.instagram.com/veereshawaralli/"><img src="https://img.shields.io/badge/Instagram-492883?style=for-the-badge&amp;logo=instagram&amp;logoColor=E3D6FF" width="106" alt="Instagram" /></a>
 </p>
