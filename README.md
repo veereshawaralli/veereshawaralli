@@ -1,12 +1,60 @@
 <!-- Veeresh · github.com/veereshawaralli -->
 <p align="center">
-  <img src="assets/eclipse.svg" width="100%" alt="Veeresh · @veereshawaralli · Python, backend engineering and machine learning" />
+  <img src="assets/midnight.svg" width="100%" alt="Veeresh · Python, backend engineering and machine learning. Pip waves as a train crosses a neon city." />
 </p>
 
 <p align="center">
   <strong>I’m Veeresh, a final-year student and competitive programmer in India.</strong><br />
   I like finding the pattern that turns a hard problem into a short Python function.
 </p>
+
+### Can you get Pip home?
+
+The little robot on the roof has **7 units of charge**. Each stop adds or drains the amount shown. The battery holds at most **9** units, and Pip shuts down if it hits **0**, even at the last stop.
+
+<p align="center">
+  <img src="assets/metro.svg" width="100%" alt="Pip’s last train. Starting at 7 of 9, Express changes charge by −4, −3, +5, −3. Harbor by −5, +6, −4, −3. Market by +5, −2, −4, −3." />
+</p>
+
+Read each line from left to right. **Open one route** to see where Pip ends up.
+
+<details>
+<summary><strong>A · Take the Express</strong></summary>
+
+<p align="center">
+  <img src="assets/recharge.svg" width="100%" alt="Pip has run out of power." />
+</p>
+
+**One stop too soon.** Pip goes from 7 to 3 to 0. The charger at the third stop is just out of reach.
+
+</details>
+
+<details>
+<summary><strong>B · Ride along the Harbor</strong></summary>
+
+<p align="center">
+  <img src="assets/homecoming.svg" width="100%" alt="Pip gets home to a rooftop cat as fireworks light up the skyline." />
+</p>
+
+**Home with one unit left.** Pip’s battery went from 7 to 2, then 8, 4 and 1. Someone was waiting on the roof.
+
+</details>
+
+<details>
+<summary><strong>C · Go through the Market</strong></summary>
+
+<p align="center">
+  <img src="assets/recharge.svg" width="100%" alt="Pip has run out of power." />
+</p>
+
+**The first charger is the trap.** Only 2 of the 5 units fit. Pip leaves with 9, then drops to 7, 3 and finally 0.
+
+</details>
+
+### Bonus rounds
+
+<details>
+<summary><strong>Can I predict your number?</strong></summary>
 
 <p align="center">
   <img src="assets/eye.svg" width="100%" alt="A 20-second mind trick · Pick three digits" />
@@ -35,7 +83,10 @@ For example, `742 − 247 = 495`, then `495 + 594 = 1089`.
 </details>
 </details>
 
-<h3 align="center">Which sort finishes first?</h3>
+</details>
+
+<details>
+<summary><strong>Watch three sorting algorithms race</strong></summary>
 
 <p align="center">Same 16 numbers, one comparison per tick. The white bars show the two values just compared.</p>
 
@@ -54,6 +105,8 @@ nums = [14, 13, 5, 6, 16, 3, 9, 12,
 I counted comparisons between values. Bubble sort stops after a pass with no swaps. Insertion sort swaps adjacent values until the next value is in place. Quicksort uses the last value as its pivot.
 
 **Quicksort won this round** with 43 comparisons. Insertion sort took 75 and bubble sort took 105. Change the input order and the winner can change too.
+
+</details>
 
 </details>
 
